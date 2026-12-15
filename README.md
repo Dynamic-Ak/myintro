@@ -8,8 +8,13 @@ I built this website to present my professional experience, education, technical
 
 - **About:** My background as a data and software engineer, technical expertise, Databricks certification, achievements, yoga club leadership and hobbies.
 - **Experience:** My internships at Sigmoid and NIT Kurukshetra, and my education.
-- **Projects:** Five featured technical projects and three practical personal apps, with GitHub links.
+- **Projects:** Seven featured technical projects and three practical personal apps, with GitHub links.
 - Dark/light mode, responsive layout, resume and social links, and total/live visitor counters.
+
+## Recent featured projects
+
+- **[Xoto — Real-Time Wellness Platform](https://www.xoto.live)** — I contributed to backend architecture and deployment for a team-built wellness and counselling platform, including authentication, professional onboarding, role-based access, real-time presence, session management and chat. **Tech:** Python · FastAPI · Firebase Auth · Firestore · Realtime Database · Socket.IO · AWS S3 · Render · Netlify.
+- **Sunny Store — Grocery E-Commerce PWA** — I built a mobile-first grocery shopping application with product search, cart and order management, inventory, owner controls and responsive PWA interfaces. **Tech:** JavaScript · HTML · CSS · Vite · Firebase · Netlify Functions · Cloudinary · PWA · Playwright · GitHub Actions.
 
 ## Technology stack
 
