@@ -30,6 +30,12 @@
     "tags": "skills expertise achievement"
   },
   {
+    "title": "Full-Stack & Cloud Applications",
+    "text": "FastAPI, REST APIs, Firebase Auth, Firestore, Realtime Database, Socket.IO, JavaScript, HTML, CSS, Vite, PWA, AWS S3, Cloudinary, Render, Netlify, Netlify Functions, Playwright, Firebase Emulator Suite, GitHub Actions",
+    "page": "about",
+    "tags": "skills expertise full stack backend cloud deployment testing"
+  },
+  {
     "title": "Languages & Tools",
     "text": "Python, SQL, Bash, Flask, Streamlit, Gradio, Plotly, REST APIs, Git, CI/CD",
     "page": "about",
@@ -124,6 +130,19 @@
     "text": "2018 — 2019 | 86.4%",
     "page": "experience",
     "tags": "career internship work education experience"
+  },
+  {
+    "title": "Xoto — Real-Time Wellness Platform",
+    "text": "I contributed to backend architecture and deployment for a team-built wellness and counselling platform, including authentication, professional onboarding, role-based access, real-time presence, session management and chat. Python · FastAPI · Firebase Auth · Firestore · Realtime Database · Socket.IO · AWS S3 · Render · Netlify",
+    "page": "projects",
+    "tags": "project application architecture demo full stack backend Xoto — Real-Time Wellness Platform",
+    "url": "https://www.xoto.live"
+  },
+  {
+    "title": "Sunny Store — Grocery E-Commerce PWA",
+    "text": "I built a mobile-first grocery shopping application with product search, cart and order management, inventory, owner controls and responsive PWA interfaces. JavaScript · HTML · CSS · Vite · Firebase · Netlify Functions · Cloudinary · PWA · Playwright · GitHub Actions",
+    "page": "projects",
+    "tags": "project application architecture demo full stack backend Sunny Store — Grocery E-Commerce PWA"
   },
   {
     "title": "EdTech Learning Analytics Pipeline",
