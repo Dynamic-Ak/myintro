@@ -2,3 +2,7 @@
 .pwa-install { display:inline-block; margin-top:8px; padding:6px 12px; border:1px solid currentColor; border-radius:8px; color:inherit; font:inherit; font-size:12px; cursor:pointer; }
 .pwa-install:focus-visible { outline:2px solid #b8a5ff; outline-offset:3px; }
 .pwa-hint { margin-top:6px; font-size:11px; color:inherit; }
+/* Compact icon-only install control; generous invisible tap area. */
+.pwa-install { display:inline-flex; align-items:center; justify-content:center; width:32px; height:32px; padding:0; margin-top:4px; border:0; border-radius:6px; background:transparent; color:inherit; }
+.pwa-install svg { display:block; pointer-events:none; }
+.pwa-install:hover { background:rgba(128,128,128,.12); }
