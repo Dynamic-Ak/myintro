@@ -6,3 +6,7 @@
 .pwa-install { display:inline-flex; align-items:center; justify-content:center; width:32px; height:32px; padding:0; margin-top:4px; border:0; border-radius:6px; background:transparent; color:inherit; }
 .pwa-install svg { display:block; pointer-events:none; }
 .pwa-install:hover { background:rgba(128,128,128,.12); }
+
+.pwa-social-item[hidden] { display:none !important; }
+.social-item .pwa-install { margin:0; color:var(--light-gray-70); width:24px; height:24px; }
+.social-item .pwa-install:hover { color:var(--light-gray); }

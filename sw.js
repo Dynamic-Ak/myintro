@@ -1,4 +1,4 @@
-const CACHE = 'ak-portfolio-v2';
+const CACHE = 'ak-portfolio-v3';
 const ROOT = new URL('./', self.location.href);
 const CORE = ["./","./index.html","./manifest.webmanifest","./assets/css/style.css","./assets/css/portfolio-v2.css","./assets/css/pwa.css","./assets/js/script.js","./assets/js/portfolio-core.js","./assets/js/portfolio-v2.js","./assets/js/visitor.js","./assets/js/pwa.js","./assets/data/portfolio-knowledge.json","./assets/images/my-avatar.png","./assets/images/pwa-192.png","./assets/images/pwa-512.png"];
 self.addEventListener('install', event => event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(CORE.map(path => new Request(new URL(path, ROOT), {cache:'reload'}))))));
